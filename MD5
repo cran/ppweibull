@@ -1,0 +1,13 @@
+16e6f3a60d55c432b9033c7e5ff15a8b *DESCRIPTION
+6eb3f222b75eea6ae58e75a01d6c2664 *INDEX
+51cc6b180038ac7ac85c6645af021a77 *NAMESPACE
+b2848087546f99464402155c99f4f549 *R/choose.pweibull.R
+09f93140f74ffeb110aa22b86456312a *R/choose2.pweibull.R
+13747eca64f04d6ab864b5d2e6017726 *R/dpweibull.R
+49589b1f565e7378360438f880943f45 *R/fit.pweibull.R
+cdc85e2d76a37acdfd835c565d0db335 *R/ppweibull.R
+12d24b81671ffaf407b81352c86c3d55 *R/qpweibull.R
+c4e35d500f626ecb649ce4aaab7323a0 *R/rpweibull.R
+2747c8d21ea0b1d0fb00ce84262cc650 *man/choose.pweibull.Rd
+c51d2eb10fc487ad2f3a90869d6fe408 *man/fit.pweibull.Rd
+f87528f72469003267a658120f2587e2 *man/pweibull.Rd

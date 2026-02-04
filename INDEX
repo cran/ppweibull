@@ -1,0 +1,5 @@
+choose.pweibull  Choose a partition for a specified power piecewise Weibull model.
+fit.pweibull     Parameter estimation for the power piecewise Weibull model.
+pweibull         Density, distribution function, quantile function, and random generation for the     power piecewise Weibull distribution.
+
+
